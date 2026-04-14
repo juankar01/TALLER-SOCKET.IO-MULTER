@@ -1,0 +1,34 @@
+# Node modules
+node_modules/
+
+# Archivos subidos por Multer
+uploads/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Entornos
+.env
+.env.local
+.env.*.local
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+
+# Build / coverage
+dist/
+build/
+coverage/
+
+# Otros
+*.tmp
